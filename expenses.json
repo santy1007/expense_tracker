@@ -1,0 +1,14 @@
+[
+    {
+        "date": "2026-12-31",
+        "amount": 205.0,
+        "category": "Food",
+        "note": "swiggy"
+    },
+    {
+        "date": "2026-12-31",
+        "amount": 50.0,
+        "category": "Travel",
+        "note": "auto"
+    }
+]
