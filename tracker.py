@@ -59,6 +59,22 @@ class ExpenseTracker:
         self.save()
         return removed
 
+    def monthly_budget(self, budget):
+        if budget <= 0:
+            return None
+        return self.get_total() - budget
+
+    def biggest_expenses(self, top=3):
+        sorted_list = sorted(self.expenses, key=lambda x: x["amount"], reverse=True)
+        return sorted_list[:top]
+    
+    def search_by_category(self, category):
+        results = []
+        for e in self.expenses:
+            if e["category"].lower() == category.lower():
+                results.append(e)
+        return results
+
 
 if __name__ == "__main__":
     t = ExpenseTracker("test_expenses.json")
